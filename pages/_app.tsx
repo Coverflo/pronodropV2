@@ -9,3 +9,13 @@ export default function MyApp({ Component, pageProps }: AppProps) {
     </Layout>
   )
 }
+
+import { Bricolage_Grotesque, Poppins } from "next/font/google";
+
+const bricolageGrotesque = Bricolage_Grotesque({
+  variable: "--bricolage-grotesque",
+  subsets: ["latin"],
+  weight: "500",
+  adjustFontFallback: false,        // ✅ évite l'erreur
+  fallback: ["system-ui", "Arial"], // ✅ police de secours
+});
